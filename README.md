@@ -9,7 +9,8 @@ dari laporan penumpang. Turunan dari repo `tubes2`; fitur simulasi, optimasi, ad
 Data rute, halte, jadwal, dan jalur peta di `data/shuttle.json` diambil dari
 [ModaHub PetakPeta](https://modahub.petakpeta.com/rute/kampus_jatinangor/ITBJ_SHUTTLE/shuttle-dalam-kampus-itb-jatinangor)
 (Transport for Bandung, Agu 2026 · OpenStreetMap): 8 halte melingkar (halte Labtek V sengaja tidak dipakai), berangkat dari Gerbang Utama
-setiap 20 menit pukul 06:45–15:45, satu putaran sekitar 13 menit.
+setiap 15 menit pukul 06:45–15:45, satu putaran sekitar 13 menit. Interval 15 menit mengikuti info di web resmi shuttle
+(Des 2026); data ModaHub sebelumnya menulis 20 menit.
 Posisi halte dan garis rute di peta disesuaikan dengan letak gedung dan jalan kampus
 di OpenStreetMap (Nov 2026), supaya garisnya mengikuti jalan dan penanda halte ada di depan gedungnya.
 

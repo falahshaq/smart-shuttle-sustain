@@ -10,7 +10,7 @@
     "mulai": "06:45",
     "selesai": "15:45"
   },
-  "interval_menit": 20,
+  "interval_menit": 15,
   "waktu_henti": 0,
   "armada": {
     "jumlah_bus": 2
